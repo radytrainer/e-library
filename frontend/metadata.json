@@ -1,0 +1,8 @@
+{
+  "name": "គម្ពី-ELibrary",
+  "description": "A comprehensive digital library platform featuring interactive reading, author publishing tools, and AI-powered book discovery.",
+  "requestFramePermissions": [
+    "camera",
+    "microphone"
+  ]
+}
